@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "BookVault",
+    "slug": "bookvault",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.isecureaudit.bookvault",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "ffa3b6c9-1861-406b-b24a-f9456516bb54"
+      }
+    },
+    "plugins": [
+      "expo-localization"
+    ]
+  }
+}
