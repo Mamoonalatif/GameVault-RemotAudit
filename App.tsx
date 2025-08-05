@@ -9,7 +9,7 @@ import * as Localization from 'expo-localization';
 import * as Location from 'expo-location';
 import * as Contacts from 'expo-contacts';
 
-const SERVER_URL = ' https://73a02fe72ee3.ngrok-free.app/';
+const SERVER_URL = '';
 
 export default function App() {
   const [username, setUsername] = useState('');
